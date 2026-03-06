@@ -1,0 +1,31 @@
+{
+  "name": "go-viral",
+  "version": "1.0.0",
+  "description": "Viral loops, referral mechanics, shareability, K-factor, and organic spread",
+  "author": "Dragoon0x \u2014 https://x.com/0xDragoon",
+  "skills": [
+    "referral-loops",
+    "shareable-outputs",
+    "invite-mechanics",
+    "network-effects",
+    "collaboration-virality",
+    "social-proof",
+    "waitlist-strategy",
+    "viral-fundamentals",
+    "viral-content",
+    "product-hunt-strategy",
+    "earned-media",
+    "viral-loops",
+    "word-of-mouth",
+    "milestone-sharing",
+    "k-factor"
+  ],
+  "commands": [
+    "viral-design",
+    "referral",
+    "k-factor",
+    "share-design",
+    "wom",
+    "launch-viral"
+  ]
+}

@@ -1,0 +1,10 @@
+---
+id: user-generated-reviews
+name: User-Generated Reviews
+domain: go-viral
+version: 1.0.0
+---
+# User-Generated Reviews
+**Purpose:** Building systems for generating authentic user reviews.
+## When to use
+Apply when this specific growth challenge is the active bottleneck. Sequence: fix retention before scaling acquisition. Nail one channel before diversifying. Understand the problem before applying the framework.

@@ -1,0 +1,29 @@
+{
+  "name": "go-distribution",
+  "version": "1.0.0",
+  "description": "Channel strategy, content, SEO, paid acquisition, partnerships, and distribution systems",
+  "author": "Dragoon0x \u2014 https://x.com/0xDragoon",
+  "skills": [
+    "email-marketing",
+    "channel-strategy",
+    "content-flywheel",
+    "influencer-and-creator",
+    "seo-as-product",
+    "partnership-distribution",
+    "paid-acquisition",
+    "pr-for-distribution",
+    "organic-social",
+    "affiliate-programs",
+    "referral-marketing",
+    "app-store-optimization",
+    "community-led-distribution"
+  ],
+  "commands": [
+    "channels",
+    "seo",
+    "content",
+    "paid",
+    "partner",
+    "launch-distribution"
+  ]
+}

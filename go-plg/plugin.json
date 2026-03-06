@@ -1,0 +1,36 @@
+{
+  "name": "go-plg",
+  "version": "1.0.0",
+  "description": "Product-led growth, activation, onboarding, expansion loops, and self-serve conversion",
+  "author": "Dragoon0x \u2014 https://x.com/0xDragoon",
+  "skills": [
+    "freemium-design",
+    "self-serve-conversion",
+    "product-growth-loops",
+    "trial-design",
+    "in-product-virality",
+    "usage-based-pricing",
+    "onboarding-optimization",
+    "plg-metrics",
+    "expansion-revenue",
+    "plg-fundamentals",
+    "pricing-page-optimization",
+    "user-segmentation-plg",
+    "seat-expansion",
+    "product-qualified-leads",
+    "plg-sales-handoff",
+    "reverse-trials",
+    "aha-moment",
+    "product-analytics-for-growth",
+    "time-to-value",
+    "activation-design"
+  ],
+  "commands": [
+    "activate",
+    "plg-audit",
+    "ttv",
+    "freemium",
+    "expansion",
+    "pql"
+  ]
+}

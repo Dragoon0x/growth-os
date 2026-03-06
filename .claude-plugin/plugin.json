@@ -1,0 +1,16 @@
+{
+  "name": "growth-os",
+  "version": "1.0.0",
+  "description": "The growth stack for teams that can't afford a growth agency. PLG, distribution, community, viral mechanics, retention, analytics, and GTM \u2014 in one cohesive system.",
+  "author": "Dragoon0x \u2014 https://x.com/0xDragoon",
+  "license": "MIT",
+  "plugins": [
+    "go-plg",
+    "go-distribution",
+    "go-community",
+    "go-viral",
+    "go-retention",
+    "go-analytics",
+    "go-gtm"
+  ]
+}

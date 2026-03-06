@@ -1,0 +1,36 @@
+{
+  "name": "go-gtm",
+  "version": "1.0.0",
+  "description": "Go-to-market strategy, launches, positioning, messaging, and sales motion",
+  "author": "Dragoon0x \u2014 https://x.com/0xDragoon",
+  "skills": [
+    "customer-reference-program",
+    "product-launch",
+    "messaging-framework",
+    "smb-gtm",
+    "icp-definition",
+    "launch-metrics",
+    "demand-generation",
+    "analyst-relations",
+    "events-strategy",
+    "sales-motion-design",
+    "pricing-gtm",
+    "category-creation-gtm",
+    "competitive-positioning",
+    "awards-and-recognition",
+    "go-to-market-testing",
+    "developer-gtm",
+    "positioning",
+    "international-gtm",
+    "gtm-strategy",
+    "sales-enablement",
+    "enterprise-gtm"
+  ],
+  "commands": [
+    "gtm",
+    "position",
+    "message",
+    "launch",
+    "icp"
+  ]
+}

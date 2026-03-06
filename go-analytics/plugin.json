@@ -1,0 +1,34 @@
+{
+  "name": "go-analytics",
+  "version": "1.0.0",
+  "description": "Growth analytics, experimentation, funnels, attribution, and metrics systems",
+  "author": "Dragoon0x \u2014 https://x.com/0xDragoon",
+  "skills": [
+    "qualitative-research",
+    "attribution-modeling",
+    "data-driven-culture",
+    "north-star-metric",
+    "growth-dashboards",
+    "growth-reporting",
+    "funnel-analysis",
+    "product-analytics-setup",
+    "growth-analytics-fundamentals",
+    "growth-experiments",
+    "segmentation-analysis",
+    "cac-analysis",
+    "cohort-analysis",
+    "ab-testing",
+    "ltv-modeling",
+    "sql-for-growth",
+    "competitive-analytics"
+  ],
+  "commands": [
+    "north-star",
+    "funnel",
+    "experiment",
+    "attribution",
+    "dashboard",
+    "analytics-setup",
+    "cohort"
+  ]
+}

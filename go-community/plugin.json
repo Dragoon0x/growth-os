@@ -1,0 +1,30 @@
+{
+  "name": "go-community",
+  "version": "1.0.0",
+  "description": "Community building, flywheels, ambassador programs, and community-led growth",
+  "author": "Dragoon0x \u2014 https://x.com/0xDragoon",
+  "skills": [
+    "ambassador-programs",
+    "community-content",
+    "community-led-product",
+    "community-fundamentals",
+    "discord-strategy",
+    "community-monetization",
+    "slack-community",
+    "community-metrics",
+    "community-moderation",
+    "forum-building",
+    "community-flywheel",
+    "community-events",
+    "super-users",
+    "user-groups"
+  ],
+  "commands": [
+    "community-build",
+    "community-audit",
+    "ambassador",
+    "community-gtm",
+    "community-metrics",
+    "community-content"
+  ]
+}
